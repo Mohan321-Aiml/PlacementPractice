@@ -19,4 +19,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Mohan321-Aiml/PlacementPractice/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+## Two Pointers
+|  |
+| ------- |
+| [3794-reverse-string-prefix](https://github.com/Mohan321-Aiml/PlacementPractice/tree/master/3794-reverse-string-prefix) |
+## String
+|  |
+| ------- |
+| [3794-reverse-string-prefix](https://github.com/Mohan321-Aiml/PlacementPractice/tree/master/3794-reverse-string-prefix) |
 <!---LeetCode Topics End-->
